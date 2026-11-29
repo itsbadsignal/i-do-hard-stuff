@@ -1,21 +1,25 @@
-# I do C
+# I do low-level
 
-At least I'm hoping to. I can barely call myself a 'programmer'. But, since  [traditional coding is about to die](https://www.youtube.com/watch?v=SZkmJVwPkAY), and because I've never seen so much SlopScript being shipped, I've decided to go against the tide. Because I don't trust the furries who are screaming about memory-safety, C must be the way to go, period.
+At least I’m hoping to. I can barely call myself a programmer yet. But I’ve decided to go against the current trend of treating software as an abstraction layer someone else is responsible for understanding.
+
+I want to know how things actually work.
 
 ## What I want to write
 
 > *Because I'm really a noob at all this, things will change with time*
 
-- Cool stuff, not sure where to begin yet
-- Just want to get really good at it
+- Cool low-level and security projects
+- Notes from my study path
+- C, assembly, operating systems, networking, RE, and exploitation
+- Experiments, broken code, and eventually less-broken code
 
-## What I have written
+## The plan
 
-> The base
+I’m following a structured curriculum you can [check here.](./CURRICULUM.md)
 
 ## So...
 
-This will be somewhat of a random repo with lot's of different things thrown at it, in the likes of a lab. Don't expect much order tbh.
+This will be somewhat of a random repo with lots of different things thrown into it, in the style of a lab. Don’t expect much order, honestly.
 
 ## Contribution
 
