@@ -1,6 +1,6 @@
-# I do low-level
+# I do hard stuff
 
-At least I’m hoping to. I can barely call myself a programmer yet. But I’ve decided to go against the current trend of treating software as an abstraction layer someone else is responsible for understanding.
+At least I’m trying to. But I’ve decided to go against the current trend of treating software as an abstraction layer someone else is responsible for understanding.
 
 I want to know how things actually work.
 
