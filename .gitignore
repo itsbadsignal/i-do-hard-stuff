@@ -8,7 +8,6 @@
 *.so
 *.out
 *.d
-*.c
 
 # Core dumps and Valgrind leftovers
 core
